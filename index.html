@@ -6,46 +6,7 @@
 <title>CLAUDIUS — Mapa da Arquitectura · 06 Mar 2026</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-:root{--void:#08080d;--s1:#0e0e16;--s2:#14141e;--s3:#1a1a28;--border:#222236;--t:#d4d0c8;--td:#7a7a8c;--tf:#3a3a4c;--gold:#c8a050;--goldd:rgba(200,160,80,.1);--cyan:#4ecdc4;--violet:#8b5cf6;--green:#34d399;--red:#ef4444;--blue:#60a5fa;--amber:#f59e0b;--pink:#ec4899;--r:6px}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'IBM Plex Mono',monospace;background:var(--void);color:var(--t);min-height:100vh;overflow-x:hidden}
-body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 20% 0%,rgba(200,160,80,.03),transparent 60%),radial-gradient(ellipse at 80% 100%,rgba(78,205,196,.02),transparent 60%);pointer-events:none;z-index:0}
-.page{max-width:1100px;margin:0 auto;padding:40px 24px 80px;position:relative;z-index:1}
-.hdr{margin-bottom:48px;border-bottom:1px solid var(--border);padding-bottom:32px}
-.hdr-eye{font-size:.6rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
-.hdr h1{font-family:'Instrument Serif',serif;font-size:2.8rem;font-weight:400;color:var(--t);line-height:1.1}
-.hdr h1 em{font-style:italic;color:var(--gold)}
-.hdr-sub{font-size:.75rem;color:var(--td);margin-top:10px;line-height:1.6}
-.hdr-date{font-size:.6rem;color:var(--tf);margin-top:12px;letter-spacing:.1em}
-.sec{margin-bottom:40px}
-.sec-title{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;display:flex;align-items:center;gap:10px}
-.sec-title::after{content:'';flex:1;height:1px;background:var(--border)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
-.card{background:var(--s1);border:1px solid var(--border);border-radius:var(--r);padding:16px 18px;transition:border-color .2s}
-.card:hover{border-color:rgba(200,160,80,.3)}
-.card-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.card-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
-.card-name{font-size:.8rem;font-weight:600;color:var(--t)}
-.card-status{margin-left:auto;font-size:.55rem;padding:2px 8px;border-radius:100px;text-transform:uppercase;letter-spacing:.08em}
-.on{background:rgba(52,211,153,.12);color:var(--green)}
-.partial{background:rgba(245,158,11,.12);color:var(--amber)}
-.off{background:rgba(239,68,68,.1);color:var(--red)}
-.card-desc{font-size:.7rem;color:var(--td);line-height:1.6;margin-bottom:8px}
-.card-detail{font-size:.6rem;color:var(--tf);line-height:1.5}
-.card-detail strong{color:var(--td)}
-.flow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:12px 0}
-.flow-node{padding:6px 14px;background:var(--s2);border:1px solid var(--border);border-radius:var(--r);font-size:.65rem;color:var(--td)}
-.flow-arrow{color:var(--tf);font-size:.7rem}
-.folder-tree{font-size:.65rem;color:var(--td);line-height:1.8;padding:12px 16px;background:var(--s2);border-radius:var(--r);border:1px solid var(--border)}
-.folder-tree .dir{color:var(--gold)}
-.folder-tree .note{color:var(--tf);font-style:italic}
-.wf-row{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.03)}
-.wf-row:last-child{border:none}
-.wf-time{font-size:.65rem;color:var(--gold);min-width:44px}
-.wf-name{font-size:.7rem;flex:1}
-.wf-status{font-size:.55rem;padding:2px 8px;border-radius:100px}
-.footer{padding:32px 0;border-top:1px solid var(--border);font-size:.55rem;color:var(--tf);display:flex;justify-content:space-between;margin-top:40px}
-@media(max-width:768px){.grid{grid-template-columns:1fr}.hdr h1{font-size:1.8rem}}
+:root{--void:#08080d;--s1:#0e0e16;--s2:#14141e;--s3:#1a1a28;--border:#222236;--t:#d4d0c8;--td:#7a7a8c;--tf:#3a3a4c;--gold:#c8a050;--cyan:#4ecdc4;--violet:#8b5cf6;--green:#34d399;--red:#ef4444;--blue:#60a5fa;--amber:#f59e0b;--pink:#ec4899;--r:6px}*{margin:0;padding:0;box-sizing:border-box}body{font-family:'IBM Plex Mono',monospace;background:var(--void);color:var(--t);min-height:100vh;overflow-x:hidden}body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 20% 0%,rgba(200,160,80,.03),transparent 60%),radial-gradient(ellipse at 80% 100%,rgba(78,205,196,.02),transparent 60%);pointer-events:none;z-index:0}.page{max-width:1100px;margin:0 auto;padding:40px 24px 80px;position:relative;z-index:1}.hdr{margin-bottom:48px;border-bottom:1px solid var(--border);padding-bottom:32px}.hdr-eye{font-size:.6rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}.hdr h1{font-family:'Instrument Serif',serif;font-size:2.8rem;font-weight:400;color:var(--t);line-height:1.1}.hdr h1 em{font-style:italic;color:var(--gold)}.hdr-sub{font-size:.75rem;color:var(--td);margin-top:10px;line-height:1.6}.hdr-date{font-size:.6rem;color:var(--tf);margin-top:12px;letter-spacing:.1em}.sec{margin-bottom:40px}.sec-title{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;display:flex;align-items:center;gap:10px}.sec-title::after{content:'';flex:1;height:1px;background:var(--border)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}.card{background:var(--s1);border:1px solid var(--border);border-radius:var(--r);padding:16px 18px;transition:border-color .2s}.card:hover{border-color:rgba(200,160,80,.3)}.card-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}.card-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}.card-name{font-size:.8rem;font-weight:600;color:var(--t)}.card-status{margin-left:auto;font-size:.55rem;padding:2px 8px;border-radius:100px;text-transform:uppercase;letter-spacing:.08em}.on{background:rgba(52,211,153,.12);color:var(--green)}.partial{background:rgba(245,158,11,.12);color:var(--amber)}.off{background:rgba(239,68,68,.1);color:var(--red)}.card-desc{font-size:.7rem;color:var(--td);line-height:1.6;margin-bottom:8px}.card-detail{font-size:.6rem;color:var(--tf);line-height:1.5}.card-detail strong{color:var(--td)}.flow{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:12px 0}.flow-node{padding:6px 14px;background:var(--s2);border:1px solid var(--border);border-radius:var(--r);font-size:.65rem;color:var(--td)}.flow-arrow{color:var(--tf);font-size:.7rem}.folder-tree{font-size:.65rem;color:var(--td);line-height:1.8;padding:12px 16px;background:var(--s2);border-radius:var(--r);border:1px solid var(--border)}.folder-tree .dir{color:var(--gold)}.folder-tree .note{color:var(--tf);font-style:italic}.wf-row{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.03)}.wf-row:last-child{border:none}.wf-time{font-size:.65rem;color:var(--gold);min-width:44px}.wf-name{font-size:.7rem;flex:1}.wf-status{font-size:.55rem;padding:2px 8px;border-radius:100px}.footer{padding:32px 0;border-top:1px solid var(--border);font-size:.55rem;color:var(--tf);display:flex;justify-content:space-between;margin-top:40px}@media(max-width:768px){.grid{grid-template-columns:1fr}.hdr h1{font-size:1.8rem}}
 </style>
 </head>
 <body>
@@ -56,72 +17,42 @@ body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellips
   <div class="hdr-sub">Mapa completo do ecossistema — motores, canais, dados, automatismos.<br>"A IA serve o Humano." O Paulo decide. O sistema executa.</div>
   <div class="hdr-date">SNAPSHOT · 06 DE MARÇO DE 2026 · PORTO</div>
 </div>
-<div class="sec">
-  <div class="sec-title">Motores LLM — Quem faz o quê</div>
-  <div class="grid">
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--cyan)"></div><div class="card-name">Claude (Anthropic)</div><span class="card-status on">hub central</span></div><div class="card-desc">Cérebro estratégico. Decide, arquitecta, executa. Hub do CLAUDIUS.</div><div class="card-detail"><strong>Plano:</strong> Max · <strong>Acesso:</strong> claude.ai + Desktop + Chrome Extension + Code<br><strong>MCP:</strong> filesystem, memory, GitHub, Gmail, Calendar, bioRxiv<br><strong>Integrações:</strong> Google Drive, Gmail, Google Calendar</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">ChatGPT / DrPal</div><span class="card-status on">activo</span></div><div class="card-desc">Parceiro criativo. Vitral Moderno, simulações, DALL-E.</div><div class="card-detail"><strong>Identidade:</strong> drpal2028.base.eth<br><strong>Bridge:</strong> Claude navega via Chrome Extension<br><strong>1.216+ conversas</strong> no Cemitério Fértil</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">Perplexity Pro</div><span class="card-status on">activo</span></div><div class="card-desc">Pesquisa profunda com citações. Alimenta n8n via API.</div><div class="card-detail"><strong>Modelo:</strong> sonar-pro · <strong>API:</strong> integrada com n8n<br><strong>Uso:</strong> Nocturna (07:45), Arcanum (07:00), IG (07:15)</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--amber)"></div><div class="card-name">Grok (xAI)</div><span class="card-status partial">a investigar</span></div><div class="card-desc">Radar tempo real. X/Twitter.</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--blue)"></div><div class="card-name">NotebookLM</div><span class="card-status partial">a configurar</span></div><div class="card-desc">Biblioteca viva. Audio Overviews, Mind Maps.</div></div>
-  </div>
-</div>
-<div class="sec">
-  <div class="sec-title">Infra-Estrutura — O sistema nervoso</div>
-  <div class="grid">
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--red)"></div><div class="card-name">n8n Cloud</div><span class="card-status on">operacional</span></div><div class="card-desc">Automatismos 24/7.</div><div class="card-detail"><strong>URL:</strong> drpal2028.app.n8n.cloud</div><div style="margin-top:10px"><div class="wf-row"><span class="wf-time">07:00</span><span class="wf-name">🃏 Arcanum do Dia</span><span class="wf-status on">published</span></div><div class="wf-row"><span class="wf-time">07:15</span><span class="wf-name">🔮 Mestre de Nada IG</span><span class="wf-status on">published</span></div><div class="wf-row"><span class="wf-time">07:45</span><span class="wf-name">🌙 Máquina Nocturna</span><span class="wf-status on">published</span></div><div class="wf-row"><span class="wf-time">manual</span><span class="wf-name">🚀 Deploy Netlify</span><span class="wf-status partial">criado</span></div></div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--cyan)"></div><div class="card-name">GitHub</div><span class="card-status on">activo</span></div><div class="card-desc">Código e deploy source.</div><div class="card-detail"><strong>Conta:</strong> drpalproject2028<br><strong>Repos:</strong> chatmap-forest, claudius-architecture, drpal-project-2028</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">Netlify</div><span class="card-status on">activo</span></div><div class="card-desc">Montra pública. Deploy via API.</div><div class="card-detail"><strong>Sites:</strong> chatmap-forest-claudius, claudius-architecture<br><strong>Pipeline:</strong> Claude → GitHub → Netlify API</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">Google Workspace</div><span class="card-status on">conectado</span></div><div class="card-desc">Gmail, Calendar, Drive, Sheets.</div></div>
-  </div>
-</div>
-<div class="sec">
-  <div class="sec-title">MCP Servers — Os nervos do Claude</div>
-  <div class="grid">
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--gold)"></div><div class="card-name">filesystem</div><span class="card-status on">activo</span></div><div class="card-desc">Acesso directo ao iCloud Drive CLAUDIUS/.</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--cyan)"></div><div class="card-name">memory</div><span class="card-status on">activo</span></div><div class="card-desc">Knowledge graph persistente.</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">GitHub MCP</div><span class="card-status on">activo</span></div><div class="card-desc">Push, pull, create repos.</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--blue)"></div><div class="card-name">Gmail + Calendar + Drive</div><span class="card-status on">conectados</span></div><div class="card-desc">Email, eventos, documentos.</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--pink)"></div><div class="card-name">Claude in Chrome</div><span class="card-status on">activo</span></div><div class="card-desc">Braço no browser. Controla n8n, Netlify, ChatGPT.</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">bioRxiv</div><span class="card-status on">disponível</span></div><div class="card-desc">Preprints científicos.</div></div>
-  </div>
-</div>
-<div class="sec">
-  <div class="sec-title">iCloud Drive — Estrutura</div>
-  <div class="folder-tree">
-    <span class="dir">CLAUDIUS/</span><br>
-    ├── <span class="dir">01_Core/</span> — Credenciais, api_keys.md<br>
-    ├── <span class="dir">02_PALCORE/</span> — Pen2Pal/YYYYMMDD/ <span class="note">(13 pastas)</span><br>
-    ├── <span class="dir">03_Aprendizagem/</span><br>
-    ├── <span class="dir">04_MVP_Lab/</span> — Protótipos, n8n JSON<br>
-    ├── <span class="dir">05_Artes/</span> — NFTs, TE_REZA_2026<br>
-    ├── <span class="dir">06_Financeiro/</span> — Crypto, Stocks<br>
-    ├── <span class="dir">07_DrPAL/</span> — Publicações, Research<br>
-    ├── <span class="dir">08_Metacognicao/</span> — ChatMaps, Logs IA<br>
-    ├── <span class="dir">_Archive/</span> · <span class="dir">_Inbox/</span><br>
-    └── CLAUDE.md
-  </div>
-</div>
-<div class="sec">
-  <div class="sec-title">Fluxos Activos</div>
-  <div class="grid">
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">Briefing Matinal</div></div><div class="flow"><span class="flow-node">⏰ 07:45</span><span class="flow-arrow">→</span><span class="flow-node">Perplexity</span><span class="flow-arrow">→</span><span class="flow-node">Formatar</span><span class="flow-arrow">→</span><span class="flow-node">📧 Gmail</span></div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">Arcanum do Dia</div></div><div class="flow"><span class="flow-node">⏰ 07:00</span><span class="flow-arrow">→</span><span class="flow-node">Carta X/78</span><span class="flow-arrow">→</span><span class="flow-node">Perplexity</span><span class="flow-arrow">→</span><span class="flow-node">📧 Gmail</span></div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--pink)"></div><div class="card-name">Mestre de Nada → IG</div></div><div class="flow"><span class="flow-node">⏰ 07:15</span><span class="flow-arrow">→</span><span class="flow-node">Carta</span><span class="flow-arrow">→</span><span class="flow-node">Voz Mestre</span><span class="flow-arrow">→</span><span class="flow-node">Caption</span><span class="flow-arrow">→</span><span class="flow-node">📧</span></div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--cyan)"></div><div class="card-name">Deploy Pipeline</div></div><div class="flow"><span class="flow-node">Paulo diz</span><span class="flow-arrow">→</span><span class="flow-node">Claude gera</span><span class="flow-arrow">→</span><span class="flow-node">GitHub</span><span class="flow-arrow">→</span><span class="flow-node">Netlify</span><span class="flow-arrow">→</span><span class="flow-node">✅ Live</span></div></div>
-  </div>
-</div>
-<div class="sec">
-  <div class="sec-title">Projectos Activos — 06/03/2026</div>
-  <div class="grid">
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--blue)"></div><div class="card-name">ERA ALATUS</div><span class="card-status on">activo</span></div><div class="card-detail">CMI v15 · MarketPulse v5 · Sprint 40' · 7 consultores</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--gold)"></div><div class="card-name">PALCORE</div><span class="card-status on">activo</span></div><div class="card-detail">MarketPulse IP · Skool · SaaS backlog</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--pink)"></div><div class="card-name">Mestre de Nada</div><span class="card-status on">activo</span></div><div class="card-detail">Meta AI chatbot · @omestredenada · 78 dias (dia 17)</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--amber)"></div><div class="card-name">TE REZA 2026</div><span class="card-status partial">em progresso</span></div><div class="card-detail">Teresa Conceição · Sinais Esquecidos</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">VITRAL MODERNO</div><span class="card-status partial">conceptual</span></div><div class="card-detail">Selos, resina, velas · Símbolo ≠ Facto</div></div>
-    <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">PETRUS</div><span class="card-status partial">novo</span></div><div class="card-detail">Pessoa · Pedro Veiga · Modo de Ler</div></div>
-  </div>
-</div>
+<div class="sec"><div class="sec-title">Motores LLM — Quem faz o quê</div><div class="grid">
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--cyan)"></div><div class="card-name">Claude (Anthropic)</div><span class="card-status on">hub central</span></div><div class="card-desc">Cérebro estratégico. Decide, arquitecta, executa.</div><div class="card-detail"><strong>Plano:</strong> Max · <strong>Acesso:</strong> claude.ai + Desktop + Chrome Extension + Code<br><strong>MCP:</strong> filesystem, memory, GitHub, Gmail, Calendar, bioRxiv</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">ChatGPT / DrPal</div><span class="card-status on">activo</span></div><div class="card-desc">Parceiro criativo. Vitral Moderno, simulações, DALL-E.</div><div class="card-detail"><strong>Identidade:</strong> drpal2028.base.eth<br><strong>1.216+ conversas</strong> no Cemitério Fértil</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">Perplexity Pro</div><span class="card-status on">activo</span></div><div class="card-desc">Pesquisa profunda com citações. Alimenta n8n via API.</div><div class="card-detail"><strong>Modelo:</strong> sonar-pro · <strong>API:</strong> integrada com n8n<br><strong>Uso:</strong> Nocturna (07:45), Arcanum (07:00), IG (07:15)</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--amber)"></div><div class="card-name">Grok (xAI)</div><span class="card-status partial">a investigar</span></div><div class="card-desc">Radar tempo real. X/Twitter.</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--blue)"></div><div class="card-name">NotebookLM</div><span class="card-status partial">a configurar</span></div><div class="card-desc">Biblioteca viva. Audio Overviews, Mind Maps.</div></div>
+</div></div>
+<div class="sec"><div class="sec-title">Infra-Estrutura — O sistema nervoso</div><div class="grid">
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--red)"></div><div class="card-name">n8n Cloud</div><span class="card-status on">operacional</span></div><div class="card-desc">Automatismos 24/7.</div><div class="card-detail"><strong>Plataforma:</strong> n8n Cloud (privado)</div><div style="margin-top:10px"><div class="wf-row"><span class="wf-time">07:00</span><span class="wf-name">🃏 Arcanum do Dia</span><span class="wf-status on">published</span></div><div class="wf-row"><span class="wf-time">07:15</span><span class="wf-name">🔮 Mestre de Nada IG</span><span class="wf-status on">published</span></div><div class="wf-row"><span class="wf-time">07:45</span><span class="wf-name">🌙 Máquina Nocturna</span><span class="wf-status on">published</span></div><div class="wf-row"><span class="wf-time">manual</span><span class="wf-name">🚀 Deploy Netlify</span><span class="wf-status partial">criado</span></div></div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--cyan)"></div><div class="card-name">GitHub</div><span class="card-status on">activo</span></div><div class="card-desc">Código e deploy source.</div><div class="card-detail"><strong>Conta:</strong> drpalproject2028</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">Netlify</div><span class="card-status on">activo</span></div><div class="card-desc">Montra pública. Deploy via API.</div><div class="card-detail"><strong>Pipeline:</strong> Claude → GitHub → Netlify API</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">Google Workspace</div><span class="card-status on">conectado</span></div><div class="card-desc">Gmail, Calendar, Drive, Sheets.</div></div>
+</div></div>
+<div class="sec"><div class="sec-title">MCP Servers — Os nervos do Claude</div><div class="grid">
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--gold)"></div><div class="card-name">filesystem</div><span class="card-status on">activo</span></div><div class="card-desc">Acesso directo ao iCloud Drive.</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--cyan)"></div><div class="card-name">memory</div><span class="card-status on">activo</span></div><div class="card-desc">Knowledge graph persistente.</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">GitHub MCP</div><span class="card-status on">activo</span></div><div class="card-desc">Push, pull, create repos.</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--blue)"></div><div class="card-name">Gmail + Calendar + Drive</div><span class="card-status on">conectados</span></div><div class="card-desc">Email, eventos, documentos.</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--pink)"></div><div class="card-name">Claude in Chrome</div><span class="card-status on">activo</span></div><div class="card-desc">Braço no browser. Controla n8n, Netlify, sites externos.</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">bioRxiv</div><span class="card-status on">disponível</span></div><div class="card-desc">Preprints científicos.</div></div>
+</div></div>
+<div class="sec"><div class="sec-title">iCloud Drive — Estrutura</div><div class="folder-tree"><span class="dir">CLAUDIUS/</span><br>├── <span class="dir">01_Core/</span> — Credenciais, backups<br>├── <span class="dir">02_PALCORE/</span> — Pen2Pal/YYYYMMDD/ <span class="note">(13 pastas)</span><br>├── <span class="dir">03_Aprendizagem/</span><br>├── <span class="dir">04_MVP_Lab/</span> — Protótipos, Outputs<br>├── <span class="dir">05_Artes/</span> — NFTs, TE_REZA_2026<br>├── <span class="dir">06_Financeiro/</span><br>├── <span class="dir">07_DrPAL/</span> — Publicações, Research<br>├── <span class="dir">08_Metacognicao/</span> — ChatMaps, Logs IA<br>├── <span class="dir">_Archive/</span> · <span class="dir">_Inbox/</span><br>└── CLAUDE.md</div></div>
+<div class="sec"><div class="sec-title">Fluxos Activos</div><div class="grid">
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">Briefing Matinal</div></div><div class="flow"><span class="flow-node">⏰ 07:45</span><span class="flow-arrow">→</span><span class="flow-node">Perplexity</span><span class="flow-arrow">→</span><span class="flow-node">Formatar</span><span class="flow-arrow">→</span><span class="flow-node">📧 Gmail</span></div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">Arcanum do Dia</div></div><div class="flow"><span class="flow-node">⏰ 07:00</span><span class="flow-arrow">→</span><span class="flow-node">Carta X/78</span><span class="flow-arrow">→</span><span class="flow-node">Perplexity</span><span class="flow-arrow">→</span><span class="flow-node">📧 Gmail</span></div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--pink)"></div><div class="card-name">Mestre de Nada → IG</div></div><div class="flow"><span class="flow-node">⏰ 07:15</span><span class="flow-arrow">→</span><span class="flow-node">Carta</span><span class="flow-arrow">→</span><span class="flow-node">Voz Mestre</span><span class="flow-arrow">→</span><span class="flow-node">Caption</span><span class="flow-arrow">→</span><span class="flow-node">📧</span></div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--cyan)"></div><div class="card-name">Deploy Pipeline</div></div><div class="flow"><span class="flow-node">Paulo diz</span><span class="flow-arrow">→</span><span class="flow-node">Claude gera</span><span class="flow-arrow">→</span><span class="flow-node">GitHub</span><span class="flow-arrow">→</span><span class="flow-node">Netlify</span><span class="flow-arrow">→</span><span class="flow-node">✅ Live</span></div></div>
+</div></div>
+<div class="sec"><div class="sec-title">Projectos Activos — 06/03/2026</div><div class="grid">
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--blue)"></div><div class="card-name">ERA ALATUS</div><span class="card-status on">activo</span></div><div class="card-detail">CMI v15 · MarketPulse v5 · Sprint 40' · 7 consultores</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--gold)"></div><div class="card-name">PALCORE</div><span class="card-status on">activo</span></div><div class="card-detail">MarketPulse IP · Skool · SaaS backlog</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--pink)"></div><div class="card-name">Mestre de Nada</div><span class="card-status on">activo</span></div><div class="card-detail">Meta AI chatbot · @omestredenada · 78 dias (dia 17)</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--amber)"></div><div class="card-name">TE REZA 2026</div><span class="card-status partial">em progresso</span></div><div class="card-detail">Colaboração artística · Sinais Esquecidos</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--violet)"></div><div class="card-name">VITRAL MODERNO</div><span class="card-status partial">conceptual</span></div><div class="card-detail">Arte e produto · Símbolo ≠ Facto</div></div>
+  <div class="card"><div class="card-head"><div class="card-dot" style="background:var(--green)"></div><div class="card-name">PETRUS</div><span class="card-status partial">novo</span></div><div class="card-detail">Pessoa · Pedro Veiga · Modo de Ler</div></div>
+</div></div>
 <div class="footer">
   <span>Paulo Branco · Ferramentas de IA: Claude (Anthropic) · Porto</span>
   <span>CLAUDIUS Arquitectura · 06 de março de 2026 · GENESIS Protocol</span>
